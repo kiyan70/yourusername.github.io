@@ -1,0 +1,226 @@
+<!--
+Project: Nader's Personal Multi-page Site
+Files included below. Save each section between the markers as the filename indicated.
+Usage: create these files in one folder and open index.html in a browser.
+-->
+
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>کانال یوتیوب نادر</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">کانال یوتیوب نادر</h1>
+      <nav class="nav">
+        <a href="index.html">خانه</a>
+        <a href="about.html">درباره من</a>
+        <a href="videos.html">ویدیوها</a>
+        <a href="contact.html">تماس</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-home">
+    <section class="hero">
+      <img class="avatar" src="avatar.jpg" alt="عکس نادر" onerror="this.style.display='none'">
+      <div class="hero-text">
+        <h2>من نادرم</h2>
+        <p>ویدیوهایی از طبیعت بکر و پرندگان می‌سازم.</p>
+        <p class="cta">
+          <a class="btn btn-red" href="https://youtube.com/mychannel" target="_blank" rel="noopener">مشاهده کانال در یوتیوب</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="links">
+      <h3>لینک‌های سریع</h3>
+      <ul>
+        <li><a href="videos.html">آخرین ویدیوها</a></li>
+        <li><a href="about.html">درباره من</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">اینستاگرام</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 نادر — تمام حقوق محفوظ است.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!-- FILE: about.html -->
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>درباره من — نادر</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">کانال یوتیوب نادر</h1>
+      <nav class="nav">
+        <a href="index.html">خانه</a>
+        <a href="about.html">درباره من</a>
+        <a href="videos.html">ویدیوها</a>
+        <a href="contact.html">تماس</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="about">
+      <h2>دربارهٔ نادر</h2>
+      <p>من نادرم؛ عاشق طبیعت و عکاسی/فیلم‌برداری از پرندگان و مناظر بکر. هدفم ثبت این لحظه‌ها و به اشتراک‌ گذاشتن آرامش طبیعت با بقیه است.</p>
+      <h3>تجهیزات (نمونه)</h3>
+      <ul>
+        <li>دوربین: DSLR یا Mirrorless</li>
+        <li>لنز: تلفوتو برای ضبط پرندگان</li>
+        <li>سه‌پایه و تجهیزات صوتی پایه</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 نادر</small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!-- FILE: videos.html -->
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ویدیوها — نادر</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">کانال یوتیوب نادر</h1>
+      <nav class="nav">
+        <a href="index.html">خانه</a>
+        <a href="about.html">درباره من</a>
+        <a href="videos.html">ویدیوها</a>
+        <a href="contact.html">تماس</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container videos-page">
+    <h2>آخرین ویدیوها</h2>
+    <p>برای اضافه کردن ویدیو، لینک یوتیوب هر ویدیو را اینجا قرار دهید. نمونه‌های پیش‌فرض پایین را ببینید:</p>
+
+    <div class="video-list" id="videoList">
+      <!-- نمونه آیتم‌ها با embed یا لینک ساده -->
+      <div class="video-item">
+        <a href="https://youtube.com/watch?v=VIDEO_ID1" target="_blank" rel="noopener">ویدیوی طبیعت ۱</a>
+      </div>
+      <div class="video-item">
+        <a href="https://youtube.com/watch?v=VIDEO_ID2" target="_blank" rel="noopener">ویدیوی پرندگان ۲</a>
+      </div>
+    </div>
+
+    <p class="note">نکته: برای نمایش مستقیم ویدیوها روی صفحه، می‌توان از iframe‌های Embed یوتیوب استفاده کرد (اگر خواستی اضافه کنم).</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 نادر</small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!-- FILE: contact.html -->
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تماس — نادر</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">کانال یوتیوب نادر</h1>
+      <nav class="nav">
+        <a href="index.html">خانه</a>
+        <a href="about.html">درباره من</a>
+        <a href="videos.html">ویدیوها</a>
+        <a href="contact.html">تماس</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>تماس با من</h2>
+    <p>اگر مایلید با من تماس بگیرید یا همکاری کنید، از طریق لینک‌های زیر ارتباط برقرار کنید:</p>
+    <ul>
+      <li>کانال یوتیوب: <a href="https://youtube.com/mychannel" target="_blank" rel="noopener">youtube.com/mychannel</a></li>
+      <li>اینستاگرام: <a href="https://instagram.com/" target="_blank" rel="noopener">instagram.com/yourprofile</a></li>
+      <li>آدرس ایمیل (نمونه): <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+    </ul>
+
+    <p>می‌خواهی من یک فرم تماس ساده بسازم که ایمیل رو ارسال کنه (نیاز به سرویس دارد) یا فقط لینک‌ها کافی است؟</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 نادر</small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!-- FILE: styles.css -->
+:root{
+  --red:#e53935; /* اصلی */
+  --bg:#ffffff;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{font-family:Tahoma, Arial, sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.6}
+.container{max-width:960px;margin:0 auto;padding:16px}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.brand{margin:12px 0;font-size:20px;color:var(--red)}
+.nav a{margin-left:12px;text-decoration:none;color:#333}
+.main-home .hero{display:flex;gap:16px;align-items:center;padding:24px 0}
+.avatar{width:160px;height:160px;object-fit:cover;border-radius:8px;border:3px solid #eee}
+.hero-text h2{margin:0 0 8px 0}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600}
+.btn-red{background:var(--red);color:#fff}
+.links ul{padding:0;list-style:none}
+.links li{margin:8px 0}
+.site-footer{border-top:1px solid #eee;margin-top:24px;padding:12px 0;text-align:center;color:#666}
+.videos-page .video-list{display:flex;flex-direction:column;gap:12px}
+.video-item a{text-decoration:none;padding:10px;border:1px solid #eee;border-radius:6px;display:block}
+.note{color:#666;font-size:14px}
+@media(max-width:640px){.main-home .hero{flex-direction:column;text-align:center}.avatar{width:120px;height:120px}}
+
+<!-- FILE: script.js -->
+// فایل جاوااسکریپت کوچک برای تعاملات ساده
+document.addEventListener('DOMContentLoaded',()=>{
+  // اینجا امکان افزودن تعاملات ساده وجود دارد
+});
